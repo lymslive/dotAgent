@@ -133,3 +133,5 @@
 - `parse_sections`：移除 `^---+\s*$` 的分段判定，仅按 `## TODO` 二级标题切分需求条目
 - `find_section`：同步移除水平线作为章节结束的判定，读取与更新模式均不再被 `---` 截断
 - 验证：含 `---` 的需求可完整读取，`ls|list|List` 与 `<todo-id> <task-id>` 更新模式均正常
+
+### COMMIT: 5bc5a2f5c0390b610e95777b9754bffd7b3ebe0f
